@@ -1,0 +1,1083 @@
+{
+  "id": "learning-launch",
+  "name": "Learning Platform Launch",
+  "synthetic": true,
+  "snapshots": [
+    {
+      "sprint_id": "Sprint 1",
+      "snapshot_at": "2026-11-03T18:00:00+00:00",
+      "tasks": [
+        {
+          "task_id": "SP-001",
+          "title": "Payment API integration",
+          "status": "blocked",
+          "priority": "critical",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-01T10:00:00+00:00",
+          "due_at": "2026-11-22T18:00:00+00:00",
+          "dependency_ids": [],
+          "description": "Deliver payment api integration for the learning platform launch."
+        },
+        {
+          "task_id": "SP-002",
+          "title": "Checkout error handling",
+          "status": "blocked",
+          "priority": "high",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-01T10:00:00+00:00",
+          "due_at": "2026-11-22T18:00:00+00:00",
+          "dependency_ids": [
+            "SP-001"
+          ],
+          "description": "Deliver checkout error handling for the learning platform launch."
+        },
+        {
+          "task_id": "SP-003",
+          "title": "Course player",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver course player for the learning platform launch."
+        },
+        {
+          "task_id": "SP-004",
+          "title": "Learner dashboard",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver learner dashboard for the learning platform launch."
+        },
+        {
+          "task_id": "SP-005",
+          "title": "SSO integration",
+          "status": "blocked",
+          "priority": "high",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver sso integration for the learning platform launch."
+        },
+        {
+          "task_id": "SP-006",
+          "title": "Instructor onboarding",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver instructor onboarding for the learning platform launch."
+        },
+        {
+          "task_id": "SP-007",
+          "title": "Email notifications",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver email notifications for the learning platform launch."
+        },
+        {
+          "task_id": "SP-008",
+          "title": "Course search",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver course search for the learning platform launch."
+        },
+        {
+          "task_id": "SP-009",
+          "title": "Certificate generation",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver certificate generation for the learning platform launch."
+        },
+        {
+          "task_id": "SP-010",
+          "title": "Billing reconciliation",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver billing reconciliation for the learning platform launch."
+        },
+        {
+          "task_id": "SP-011",
+          "title": "Mobile navigation",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver mobile navigation for the learning platform launch."
+        },
+        {
+          "task_id": "SP-012",
+          "title": "Accessibility review",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver accessibility review for the learning platform launch."
+        },
+        {
+          "task_id": "SP-013",
+          "title": "Analytics events",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver analytics events for the learning platform launch."
+        },
+        {
+          "task_id": "SP-014",
+          "title": "Content moderation",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver content moderation for the learning platform launch."
+        },
+        {
+          "task_id": "SP-015",
+          "title": "Enrollment limits",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver enrollment limits for the learning platform launch."
+        },
+        {
+          "task_id": "SP-016",
+          "title": "Account settings",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver account settings for the learning platform launch."
+        },
+        {
+          "task_id": "SP-017",
+          "title": "Staging release",
+          "status": "todo",
+          "priority": "critical",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "2026-11-22T18:00:00+00:00",
+          "dependency_ids": [
+            "SP-002",
+            "SP-019"
+          ],
+          "description": "Deliver staging release for the learning platform launch."
+        },
+        {
+          "task_id": "SP-018",
+          "title": "Release notes",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver release notes for the learning platform launch."
+        },
+        {
+          "task_id": "SP-019",
+          "title": "Load testing",
+          "status": "in_progress",
+          "priority": "high",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver load testing for the learning platform launch."
+        },
+        {
+          "task_id": "SP-020",
+          "title": "Backup restore",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-01T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver backup restore for the learning platform launch."
+        },
+        {
+          "task_id": "SP-021",
+          "title": "Lesson bookmarks",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver lesson bookmarks for the learning platform launch."
+        },
+        {
+          "task_id": "SP-022",
+          "title": "Progress tracking",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver progress tracking for the learning platform launch."
+        },
+        {
+          "task_id": "SP-023",
+          "title": "Admin permissions",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver admin permissions for the learning platform launch."
+        },
+        {
+          "task_id": "SP-024",
+          "title": "Support handover",
+          "status": "todo",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver support handover for the learning platform launch."
+        },
+        {
+          "task_id": "SP-025",
+          "title": "Launch checklist",
+          "status": "todo",
+          "priority": "critical",
+          "owner": "",
+          "updated_at": "2026-11-03T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [
+            "SP-017"
+          ],
+          "description": "Deliver launch checklist for the learning platform launch."
+        }
+      ]
+    },
+    {
+      "sprint_id": "Sprint 2",
+      "snapshot_at": "2026-11-13T18:00:00+00:00",
+      "tasks": [
+        {
+          "task_id": "SP-001",
+          "title": "Payment API integration",
+          "status": "blocked",
+          "priority": "critical",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-01T10:00:00+00:00",
+          "due_at": "2026-11-22T18:00:00+00:00",
+          "dependency_ids": [],
+          "description": "Deliver payment api integration for the learning platform launch."
+        },
+        {
+          "task_id": "SP-002",
+          "title": "Checkout error handling",
+          "status": "blocked",
+          "priority": "high",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-01T10:00:00+00:00",
+          "due_at": "2026-11-22T18:00:00+00:00",
+          "dependency_ids": [
+            "SP-001"
+          ],
+          "description": "Deliver checkout error handling for the learning platform launch."
+        },
+        {
+          "task_id": "SP-003",
+          "title": "Course player",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver course player for the learning platform launch."
+        },
+        {
+          "task_id": "SP-004",
+          "title": "Learner dashboard",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver learner dashboard for the learning platform launch."
+        },
+        {
+          "task_id": "SP-005",
+          "title": "SSO integration",
+          "status": "blocked",
+          "priority": "high",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver sso integration for the learning platform launch."
+        },
+        {
+          "task_id": "SP-006",
+          "title": "Instructor onboarding",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver instructor onboarding for the learning platform launch."
+        },
+        {
+          "task_id": "SP-007",
+          "title": "Email notifications",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver email notifications for the learning platform launch."
+        },
+        {
+          "task_id": "SP-008",
+          "title": "Course search",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver course search for the learning platform launch."
+        },
+        {
+          "task_id": "SP-009",
+          "title": "Certificate generation",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver certificate generation for the learning platform launch."
+        },
+        {
+          "task_id": "SP-010",
+          "title": "Billing reconciliation",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver billing reconciliation for the learning platform launch."
+        },
+        {
+          "task_id": "SP-011",
+          "title": "Mobile navigation",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver mobile navigation for the learning platform launch."
+        },
+        {
+          "task_id": "SP-012",
+          "title": "Accessibility review",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver accessibility review for the learning platform launch."
+        },
+        {
+          "task_id": "SP-013",
+          "title": "Analytics events",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver analytics events for the learning platform launch."
+        },
+        {
+          "task_id": "SP-014",
+          "title": "Content moderation",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver content moderation for the learning platform launch."
+        },
+        {
+          "task_id": "SP-015",
+          "title": "Enrollment limits",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver enrollment limits for the learning platform launch."
+        },
+        {
+          "task_id": "SP-016",
+          "title": "Account settings",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver account settings for the learning platform launch."
+        },
+        {
+          "task_id": "SP-017",
+          "title": "Staging release",
+          "status": "todo",
+          "priority": "critical",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "2026-11-22T18:00:00+00:00",
+          "dependency_ids": [
+            "SP-002",
+            "SP-019"
+          ],
+          "description": "Deliver staging release for the learning platform launch."
+        },
+        {
+          "task_id": "SP-018",
+          "title": "Release notes",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver release notes for the learning platform launch."
+        },
+        {
+          "task_id": "SP-019",
+          "title": "Load testing",
+          "status": "in_progress",
+          "priority": "high",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver load testing for the learning platform launch."
+        },
+        {
+          "task_id": "SP-020",
+          "title": "Backup restore",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-01T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver backup restore for the learning platform launch."
+        },
+        {
+          "task_id": "SP-021",
+          "title": "Lesson bookmarks",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver lesson bookmarks for the learning platform launch."
+        },
+        {
+          "task_id": "SP-022",
+          "title": "Progress tracking",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver progress tracking for the learning platform launch."
+        },
+        {
+          "task_id": "SP-023",
+          "title": "Admin permissions",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver admin permissions for the learning platform launch."
+        },
+        {
+          "task_id": "SP-024",
+          "title": "Support handover",
+          "status": "todo",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver support handover for the learning platform launch."
+        },
+        {
+          "task_id": "SP-025",
+          "title": "Launch checklist",
+          "status": "todo",
+          "priority": "critical",
+          "owner": "",
+          "updated_at": "2026-11-13T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [
+            "SP-017"
+          ],
+          "description": "Deliver launch checklist for the learning platform launch."
+        }
+      ]
+    },
+    {
+      "sprint_id": "Sprint 3",
+      "snapshot_at": "2026-11-23T18:00:00+00:00",
+      "tasks": [
+        {
+          "task_id": "SP-001",
+          "title": "Payment API integration",
+          "status": "blocked",
+          "priority": "critical",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-01T10:00:00+00:00",
+          "due_at": "2026-11-22T18:00:00+00:00",
+          "dependency_ids": [],
+          "description": "Deliver payment api integration for the learning platform launch."
+        },
+        {
+          "task_id": "SP-002",
+          "title": "Checkout error handling",
+          "status": "blocked",
+          "priority": "high",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-01T10:00:00+00:00",
+          "due_at": "2026-11-22T18:00:00+00:00",
+          "dependency_ids": [
+            "SP-001"
+          ],
+          "description": "Deliver checkout error handling for the learning platform launch."
+        },
+        {
+          "task_id": "SP-003",
+          "title": "Course player",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver course player for the learning platform launch."
+        },
+        {
+          "task_id": "SP-004",
+          "title": "Learner dashboard",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver learner dashboard for the learning platform launch."
+        },
+        {
+          "task_id": "SP-005",
+          "title": "SSO integration",
+          "status": "done",
+          "priority": "high",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver sso integration for the learning platform launch."
+        },
+        {
+          "task_id": "SP-006",
+          "title": "Instructor onboarding",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver instructor onboarding for the learning platform launch."
+        },
+        {
+          "task_id": "SP-007",
+          "title": "Email notifications",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver email notifications for the learning platform launch."
+        },
+        {
+          "task_id": "SP-008",
+          "title": "Course search",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver course search for the learning platform launch."
+        },
+        {
+          "task_id": "SP-009",
+          "title": "Certificate generation",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver certificate generation for the learning platform launch."
+        },
+        {
+          "task_id": "SP-010",
+          "title": "Billing reconciliation",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver billing reconciliation for the learning platform launch."
+        },
+        {
+          "task_id": "SP-011",
+          "title": "Mobile navigation",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver mobile navigation for the learning platform launch."
+        },
+        {
+          "task_id": "SP-012",
+          "title": "Accessibility review",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver accessibility review for the learning platform launch."
+        },
+        {
+          "task_id": "SP-013",
+          "title": "Analytics events",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver analytics events for the learning platform launch."
+        },
+        {
+          "task_id": "SP-014",
+          "title": "Content moderation",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver content moderation for the learning platform launch."
+        },
+        {
+          "task_id": "SP-015",
+          "title": "Enrollment limits",
+          "status": "done",
+          "priority": "medium",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver enrollment limits for the learning platform launch."
+        },
+        {
+          "task_id": "SP-016",
+          "title": "Account settings",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver account settings for the learning platform launch."
+        },
+        {
+          "task_id": "SP-017",
+          "title": "Staging release",
+          "status": "blocked",
+          "priority": "critical",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "2026-11-22T18:00:00+00:00",
+          "dependency_ids": [
+            "SP-002",
+            "SP-019"
+          ],
+          "description": "Deliver staging release for the learning platform launch."
+        },
+        {
+          "task_id": "SP-018",
+          "title": "Release notes",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver release notes for the learning platform launch."
+        },
+        {
+          "task_id": "SP-019",
+          "title": "Load testing",
+          "status": "in_progress",
+          "priority": "high",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver load testing for the learning platform launch."
+        },
+        {
+          "task_id": "SP-020",
+          "title": "Backup restore",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-01T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver backup restore for the learning platform launch."
+        },
+        {
+          "task_id": "SP-021",
+          "title": "Lesson bookmarks",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Alex Rivera",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver lesson bookmarks for the learning platform launch."
+        },
+        {
+          "task_id": "SP-022",
+          "title": "Progress tracking",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Sam Patel",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver progress tracking for the learning platform launch."
+        },
+        {
+          "task_id": "SP-023",
+          "title": "Admin permissions",
+          "status": "in_progress",
+          "priority": "medium",
+          "owner": "Jordan Lee",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver admin permissions for the learning platform launch."
+        },
+        {
+          "task_id": "SP-024",
+          "title": "Support handover",
+          "status": "todo",
+          "priority": "medium",
+          "owner": "Maya Chen",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [],
+          "description": "Deliver support handover for the learning platform launch."
+        },
+        {
+          "task_id": "SP-025",
+          "title": "Launch checklist",
+          "status": "todo",
+          "priority": "critical",
+          "owner": "",
+          "updated_at": "2026-11-23T10:00:00+00:00",
+          "due_at": "",
+          "dependency_ids": [
+            "SP-017"
+          ],
+          "description": "Deliver launch checklist for the learning platform launch."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "NOTE-001",
+      "kind": "note",
+      "title": "Payment contract mismatch",
+      "task_ids": [
+        "SP-001"
+      ],
+      "content": "The payment gateway expects currency in minor units. Checkout sends decimal amounts. The team explicitly marked SP-001 blocked pending a contract fix.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "NOTE-002",
+      "kind": "note",
+      "title": "Checkout dependency",
+      "task_ids": [
+        "SP-002"
+      ],
+      "content": "Checkout error handling depends on SP-001. Tests cannot confirm error mappings until the gateway contract is fixed.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "NOTE-003",
+      "kind": "note",
+      "title": "SSO resolved",
+      "task_ids": [
+        "SP-005"
+      ],
+      "content": "SSO certificate rotation was completed on November 18. SP-005 is now done.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "NOTE-004",
+      "kind": "note",
+      "title": "Release decision",
+      "task_ids": [
+        "SP-017"
+      ],
+      "content": "The release lead requires successful staging smoke tests and completed load testing before launch.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "NOTE-005",
+      "kind": "note",
+      "title": "Owner missing",
+      "task_ids": [
+        "SP-025"
+      ],
+      "content": "The launch checklist has no accountable owner. Assigning one is a recommendation for the lead, not an action performed by the assistant.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "NOTE-006",
+      "kind": "note",
+      "title": "Load test context",
+      "task_ids": [
+        "SP-019"
+      ],
+      "content": "Load tests are running at twice the expected course-start traffic. Results are not recorded yet.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "NOTE-007",
+      "kind": "note",
+      "title": "Backup evidence missing",
+      "task_ids": [
+        "SP-020"
+      ],
+      "content": "A restore drill is planned. No completion evidence has been recorded.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "NOTE-008",
+      "kind": "note",
+      "title": "Earlier payment assumption",
+      "task_ids": [
+        "SP-001"
+      ],
+      "content": "On November 10 a developer believed the gateway fix was complete. This preliminary claim conflicts with the later task status and failed deployment.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "NOTE-009",
+      "kind": "note",
+      "title": "Healthy progress",
+      "task_ids": [
+        "SP-003"
+      ],
+      "content": "The course player passed browser acceptance checks and is complete.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "NOTE-010",
+      "kind": "note",
+      "title": "Release scope",
+      "task_ids": [
+        "SP-024"
+      ],
+      "content": "Support handover is scheduled after staging validation; no incident escalation has been opened.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "PR-001",
+      "kind": "pull_request",
+      "title": "Pull request 1",
+      "task_ids": [
+        "SP-001"
+      ],
+      "content": "PR-001 addresses the SP-001 payment contract. It is merged, but a merge does not prove deployment success.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "PR-002",
+      "kind": "pull_request",
+      "title": "Pull request 2",
+      "task_ids": [
+        "SP-002"
+      ],
+      "content": "Code changes linked to SP-002; no independent deployment status is asserted.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "PR-003",
+      "kind": "pull_request",
+      "title": "Pull request 3",
+      "task_ids": [
+        "SP-003"
+      ],
+      "content": "Code changes linked to SP-003; no independent deployment status is asserted.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "PR-004",
+      "kind": "pull_request",
+      "title": "Pull request 4",
+      "task_ids": [
+        "SP-004"
+      ],
+      "content": "Code changes linked to SP-004; no independent deployment status is asserted.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "PR-005",
+      "kind": "pull_request",
+      "title": "Pull request 5",
+      "task_ids": [
+        "SP-005"
+      ],
+      "content": "Code changes linked to SP-005; no independent deployment status is asserted.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "DEPLOY-001",
+      "kind": "deployment",
+      "title": "Staging deployment 1",
+      "task_ids": [
+        "SP-017"
+      ],
+      "content": "DEPLOY-001 is an earlier staging deployment; it is not evidence of the latest release health.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "DEPLOY-002",
+      "kind": "deployment",
+      "title": "Staging deployment 2",
+      "task_ids": [
+        "SP-017"
+      ],
+      "content": "DEPLOY-002 is an earlier staging deployment; it is not evidence of the latest release health.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "DEPLOY-003",
+      "kind": "deployment",
+      "title": "Staging deployment 3",
+      "task_ids": [
+        "SP-017"
+      ],
+      "content": "DEPLOY-003 includes PR-001. Its payment smoke test failed on November 22; staging is not verified.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "INC-001",
+      "kind": "incident",
+      "title": "Simulated alert 1",
+      "task_ids": [
+        "SP-019"
+      ],
+      "content": "Synthetic test traffic warning. No confirmed causal link to the payment blocker.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "INC-002",
+      "kind": "incident",
+      "title": "Simulated alert 2",
+      "task_ids": [
+        "SP-019"
+      ],
+      "content": "Synthetic test traffic warning. No confirmed causal link to the payment blocker.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    },
+    {
+      "id": "INC-003",
+      "kind": "incident",
+      "title": "Simulated alert 3",
+      "task_ids": [
+        "SP-001"
+      ],
+      "content": "INC-003 records payment validation failures during DEPLOY-003. This is an explicit link; it does not prove the only root cause.",
+      "occurred_at": "2026-11-22T12:00:00+00:00"
+    }
+  ]
+}

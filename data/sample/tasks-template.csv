@@ -1,0 +1,26 @@
+task_id,title,status,priority,sprint_id,snapshot_at,updated_at,owner,due_at,dependency_ids,description
+SP-001,Payment API integration,blocked,critical,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-01T10:00:00+00:00,Alex Rivera,2026-11-22T18:00:00+00:00,,Deliver payment api integration for the learning platform launch.
+SP-002,Checkout error handling,blocked,high,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-01T10:00:00+00:00,Sam Patel,2026-11-22T18:00:00+00:00,SP-001,Deliver checkout error handling for the learning platform launch.
+SP-003,Course player,done,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Jordan Lee,,,Deliver course player for the learning platform launch.
+SP-004,Learner dashboard,done,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Maya Chen,,,Deliver learner dashboard for the learning platform launch.
+SP-005,SSO integration,done,high,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Alex Rivera,,,Deliver sso integration for the learning platform launch.
+SP-006,Instructor onboarding,done,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Sam Patel,,,Deliver instructor onboarding for the learning platform launch.
+SP-007,Email notifications,done,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Jordan Lee,,,Deliver email notifications for the learning platform launch.
+SP-008,Course search,done,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Maya Chen,,,Deliver course search for the learning platform launch.
+SP-009,Certificate generation,done,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Alex Rivera,,,Deliver certificate generation for the learning platform launch.
+SP-010,Billing reconciliation,done,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Sam Patel,,,Deliver billing reconciliation for the learning platform launch.
+SP-011,Mobile navigation,done,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Jordan Lee,,,Deliver mobile navigation for the learning platform launch.
+SP-012,Accessibility review,done,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Maya Chen,,,Deliver accessibility review for the learning platform launch.
+SP-013,Analytics events,done,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Alex Rivera,,,Deliver analytics events for the learning platform launch.
+SP-014,Content moderation,done,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Sam Patel,,,Deliver content moderation for the learning platform launch.
+SP-015,Enrollment limits,done,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Jordan Lee,,,Deliver enrollment limits for the learning platform launch.
+SP-016,Account settings,in_progress,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Maya Chen,,,Deliver account settings for the learning platform launch.
+SP-017,Staging release,blocked,critical,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Alex Rivera,2026-11-22T18:00:00+00:00,SP-002;SP-019,Deliver staging release for the learning platform launch.
+SP-018,Release notes,in_progress,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Sam Patel,,,Deliver release notes for the learning platform launch.
+SP-019,Load testing,in_progress,high,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Jordan Lee,,,Deliver load testing for the learning platform launch.
+SP-020,Backup restore,in_progress,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-01T10:00:00+00:00,Maya Chen,,,Deliver backup restore for the learning platform launch.
+SP-021,Lesson bookmarks,in_progress,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Alex Rivera,,,Deliver lesson bookmarks for the learning platform launch.
+SP-022,Progress tracking,in_progress,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Sam Patel,,,Deliver progress tracking for the learning platform launch.
+SP-023,Admin permissions,in_progress,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Jordan Lee,,,Deliver admin permissions for the learning platform launch.
+SP-024,Support handover,todo,medium,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,Maya Chen,,,Deliver support handover for the learning platform launch.
+SP-025,Launch checklist,todo,critical,Sprint 3,2026-11-23T18:00:00+00:00,2026-11-23T10:00:00+00:00,,,SP-017,Deliver launch checklist for the learning platform launch.

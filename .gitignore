@@ -1,0 +1,28 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+.next/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local application state
+backend/data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+.DS_Store
+.pytest_cache/
+*.tsbuildinfo
+
+# Project documentation stays local.
+/docs/
+/IMPLEMENTATION_STATUS.md
